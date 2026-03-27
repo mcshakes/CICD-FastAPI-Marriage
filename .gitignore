@@ -49,3 +49,4 @@ htmlcov/
 
 # OS files
 .DS_Store
+docs/
